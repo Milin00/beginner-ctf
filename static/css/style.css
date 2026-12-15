@@ -88,3 +88,93 @@ body {
     text-align: center;
     font-size: 12px;
 }
+
+
+/* =========================
+   Home
+========================= */
+
+.welcome-section {
+    margin-bottom: 36px;
+}
+
+.welcome-section h1 {
+    margin: 0 0 8px;
+    font-size: 30px;
+}
+
+.welcome-section p {
+    color: #6b7280;
+}
+
+/* Progress cards */
+
+.progress-section,
+.challenge-section {
+    margin-bottom: 40px;
+}
+
+.progress-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.progress-card {
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.progress-card p {
+    margin: 0 0 12px;
+    color: #6b7280;
+}
+
+.progress-card strong {
+    font-size: 32px;
+}
+
+/* Challenge list */
+
+.challenge-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.challenge-card {
+    padding: 20px 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.challenge-card h3 {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.challenge-id {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.category-label {
+    margin-left: 12px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.difficulty {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.difficulty-beginner {
+    background: #dcfce7;
+    color: #166534;
+}

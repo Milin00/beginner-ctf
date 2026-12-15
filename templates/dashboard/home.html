@@ -1,0 +1,59 @@
+
+{% extends "base.html" %}
+
+{% block title %}ホーム | Beginner CTF{% endblock %}
+
+{% block content %}
+
+<section class="welcome-section">
+    <h1>Beginner CTF</h1>
+    <p>
+        CTFを通じて、セキュリティの仕組みと脆弱性への理解を深めよう。
+    </p>
+</section>
+
+<section class="progress-section">
+    <h2>学習進捗</h2>
+
+    <div class="progress-cards">
+        <div class="progress-card">
+            <p>攻略済み問題</p>
+            <strong>{{ solved_count }}</strong>
+        </div>
+
+        <div class="progress-card">
+            <p>全問題数</p>
+            <strong>{{ total_count }}</strong>
+        </div>
+
+        <div class="progress-card">
+            <p>攻略率</p>
+            <strong>{{ solve_rate }}%</strong>
+        </div>
+    </div>
+</section>
+
+<section class="challenge-section">
+    <h2>未攻略問題</h2>
+
+    <div class="challenge-list">
+        {% for challenge in unsolved_challenges %}
+            <article class="challenge-card">
+                <div>
+                    <span class="challenge-id">{{ challenge.id }}</span>
+                    <span class="category-label">{{ challenge.category }}</span>
+                </div>
+
+                <h3>{{ challenge.title }}</h3>
+
+                <span class="difficulty difficulty-beginner">
+                    {{ challenge.difficulty }}
+                </span>
+            </article>
+        {% empty %}
+            <p>未攻略の問題はありません。</p>
+        {% endfor %}
+    </div>
+</section>
+
+{% endblock %}
