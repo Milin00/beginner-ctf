@@ -1,0 +1,43 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Beginner CTF{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="/" class="site-logo">Beginner CTF</a>
+
+            <nav class="global-nav">
+                <a href="/">ホーム</a>
+                <a href="/challenges/?category=web">Web</a>
+                <a href="/challenges/?category=linux">Linux</a>
+                <a href="/challenges/?category=crypto">Cryptography</a>
+                <a href="/challenges/?category=forensics">Forensics</a>
+                <a href="/challenges/?category=network">Network</a>
+                <a href="/dashboard/">ダッシュボード</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <p>Beginner CTF - Security Learning Platform</p>
+    </footer>
+
+    {% block extra_js %}{% endblock %}
+</body>
+</html>
