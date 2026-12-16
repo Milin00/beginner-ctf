@@ -1,0 +1,92 @@
+
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://example.com/schemas/challenge.schema.json",
+    "title": "Beginner CTF Challenge",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "schema_version",
+        "id",
+        "title",
+        "category",
+        "difficulty",
+        "description",
+        "flag",
+        "hints",
+        "learning_objectives",
+        "tags",
+        "explanation",
+        "is_published"
+    ],
+    "properties": {
+        "schema_version": {
+            "type": "integer",
+            "const": 1
+        },
+        "id": {
+            "type": "string",
+            "pattern": "^(web|linux|crypto|forensics|network)-[0-9]{3,}$"
+        },
+        "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+        },
+        "category": {
+            "type": "string",
+            "enum": [
+                "web",
+                "linux",
+                "crypto",
+                "forensics",
+                "network"
+            ]
+        },
+        "difficulty": {
+            "type": "string",
+            "enum": [
+                "beginner",
+                "beginner-intermediate",
+                "intermediate"
+            ]
+        },
+        "description": {
+            "type": "string",
+            "const": "description.md"
+        },
+        "flag": {
+            "type": "string",
+            "pattern": "^FLAG\\{[^{}\\r\\n]+\\}$"
+        },
+        "hints": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+                "type": "string",
+                "minLength": 1
+            }
+        },
+        "learning_objectives": {
+            "type": "string",
+            "const": "learning_objectives.md"
+        },
+        "tags": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 50
+            }
+        },
+        "explanation": {
+            "type": "string",
+            "const": "explanation.md"
+        },
+        "is_published": {
+            "type": "boolean"
+        }
+    }
+}
