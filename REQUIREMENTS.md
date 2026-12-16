@@ -35,7 +35,7 @@ IT・セキュリティの基礎を学び始めた初学者を主な対象とす
 |---|---|
 | OS | Windows 11 |
 | Python | 3.12 |
-| Webフレームワーク | Django LTS |
+| Webフレームワーク | Django 5.2 LTS |
 | データベース | SQLite |
 | フロントエンド | HTML / CSS / Vanilla JavaScript |
 | ブラウザ | Google Chrome |
