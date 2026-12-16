@@ -38,7 +38,7 @@ CTF本体とWeb演習環境は別プロセスとして動作させる。
 
 | 分類 | 技術 |
 |---|---|
-| バックエンド | Python 3.12 / Django LTS 5.2 |
+| バックエンド | Python 3.12 / Django 5.2 LTS |
 | データベース | SQLite |
 | フロントエンド | HTML / CSS / Vanilla JavaScript |
 | グラフ | Chart.js |
@@ -106,7 +106,7 @@ beginner-ctf/
 │   ├── js/
 │   └── vendor/
 │
-├── challenge-data/
+├── challenge_data/
 │   ├── web/
 │   ├── linux/
 │   ├── crypto/
@@ -124,7 +124,7 @@ beginner-ctf/
 └── SECURITY.md
 ```
 
-※ `challenges-data/` は問題データを管理するディレクトリの設計例であり、既存のDjangoアプリ `challenges/` とは役割を分ける。
+※ `challenge_data/` はCTF問題データを管理するディレクトリであり、Djangoアプリ `challenges/` とは役割を分ける。
 
 ---
 
@@ -304,7 +304,7 @@ SQLiteには問題IDやタイトルなどの検索・表示に必要な情報を
 ### 5.2 問題データ構成
 
 ```text
-challenges-data/
+challenge_data/
 └── web/
     └── web-001/
         ├── challenge.json

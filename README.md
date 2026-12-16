@@ -68,7 +68,7 @@ Beginner CTFは、CTF（Capture The Flag）を初めて学ぶ人を対象とし�
 ### 1. Clone the repository
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/Milin00/beginner-ctf.git
 cd beginner-ctf
 ```
 
@@ -123,7 +123,7 @@ beginner-ctf/
 │   └── network/
 ├── templates/
 ├── static/
-├── backups/                # Local backup data
+├── backups/                # Local backup data (Git管理対象外)
 ├── manage.py
 ├── requirements.txt
 └── ...
@@ -162,7 +162,7 @@ beginner-ctf/
 
 ## License
 
-本プロジェクトはMIT Licenseで公開する予定です。
+本プロジェクトのソースコードはMIT Licenseで公開しています。
 
 問題データ、画像、配布ファイルなどの第三者コンテンツについては、それぞれのライセンス・利用条件を確認してください。
 
