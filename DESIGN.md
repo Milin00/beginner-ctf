@@ -38,7 +38,7 @@ CTF本体とWeb演習環境は別プロセスとして動作させる。
 
 | 分類 | 技術 |
 |---|---|
-| バックエンド | Python 3.12 / Django LTS |
+| バックエンド | Python 3.12 / Django LTS 5.2 |
 | データベース | SQLite |
 | フロントエンド | HTML / CSS / Vanilla JavaScript |
 | グラフ | Chart.js |
@@ -106,7 +106,7 @@ beginner-ctf/
 │   ├── js/
 │   └── vendor/
 │
-├── challenges-data/
+├── challenge-data/
 │   ├── web/
 │   ├── linux/
 │   ├── crypto/

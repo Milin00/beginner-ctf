@@ -109,21 +109,24 @@ http://127.0.0.1:8000/
 
 ## Project Structure
 
-```text
 beginner-ctf/
-├── config/              # Django project configuration
-├── challenges/          # CTF challenge data
-├── templates/           # HTML templates
-├── static/              # CSS, JavaScript, images
-├── backups/             # Local backup data
+├── config/                 # Django project configuration
+├── challenges/             # Django application
+├── learning/               # Learning records
+├── dashboard/              # Dashboard
+├── lab/                    # Web lab management
+├── challenge_data/         # CTF challenge data
+│   ├── web/
+│   ├── linux/
+│   ├── crypto/
+│   ├── forensics/
+│   └── network/
+├── templates/
+├── static/
+├── backups/                # Local backup data
 ├── manage.py
 ├── requirements.txt
-├── README.md
-├── REQUIREMENTS.md
-├── DESIGN.md
-├── SECURITY.md
-└── CONTRIBUTING.md
-```
+└── ...
 
 ※ディレクトリ構成は開発予定を含みます。
 

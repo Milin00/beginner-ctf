@@ -151,7 +151,7 @@ Git Pull後、以下のコマンドで問題データを同期する。
 ### 5.2 ディレクトリ構成
 
 ```text
-challenges/
+challenge_data/
 └── web/
     └── web-001/
         ├── challenge.json
