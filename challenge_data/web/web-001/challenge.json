@@ -1,0 +1,22 @@
+
+{
+    "schema_version": 1,
+    "id": "web-001",
+    "title": "Login Bypass",
+    "category": "web",
+    "difficulty": "beginner",
+    "description": "description.md",
+    "flag": "FLAG{sql_injection_basic}",
+    "hints": [
+        "hints/hint-1.md",
+        "hints/hint-2.md",
+        "hints/hint-3.md"
+    ],
+    "learning_objectives": "learning_objectives.md",
+    "tags": [
+        "SQL Injection",
+        "Authentication"
+    ],
+    "explanation": "explanation.md",
+    "is_published": false
+}
