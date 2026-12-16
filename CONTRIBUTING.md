@@ -19,7 +19,7 @@
 リポジトリをクローンします。
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/Milin00/beginner-ctf.git
 cd beginner-ctf
 ```
 
